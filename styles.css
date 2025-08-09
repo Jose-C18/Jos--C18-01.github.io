@@ -1,0 +1,65 @@
+body {
+	background: black;
+}
+
+p {
+	color: blue;
+}
+.postcard {
+	background: white;
+	width: 400px;
+	height: 300px;
+	margin: auto;
+    padding-left: 10px;
+}
+.postcard-header {
+	display: flex;
+}
+.postcard-header h1 {
+	height: 40px;
+	width: 50px;
+}
+div h1{
+    font-size: 20px;
+  
+
+  
+
+
+}
+.postcard-header img {
+	height: 50px;
+	width: 50px;
+    margin-left: 210px;
+    margin-top: 10px;
+   
+}
+.postcard-body {
+	display: flex;
+}
+.body-left p:first-child {
+	margin-top: 0;
+}
+.body-left,
+.body-right {
+	padding: 10px;
+    font-size: 15px;
+    
+    
+ 
+
+}
+input {
+	border: 10px;
+    border-color: black;
+	border-bottom: 80px;
+    margin-left: 10px;
+}
+.postcard-footer {
+	text-align: center;
+}
+button {
+	background-color: black;
+	padding: 5px;
+    color:antiquewhite
+}
